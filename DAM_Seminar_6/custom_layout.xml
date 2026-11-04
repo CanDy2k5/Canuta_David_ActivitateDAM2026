@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation = "vertical"
+    android:padding = "12dp">
+
+
+
+    <TextView
+        android:id="@+id/tvTitlu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Titlul Cărții"
+        android:textSize="20sp"></TextView>
+
+    <TextView
+        android:id="@+id/tvAutor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Numele autorului"
+        android:textSize="16sp"></TextView>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id = "@+id/tvGen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/tvNrPagini"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </TextView>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvEvaluare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Evaluare: 4.5/5"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/tvCitita"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Citita: Da"
+            android:layout_marginEnd="12dp" />
+
+        <TextView
+            android:id="@+id/tvFormat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fizic"
+            android:layout_marginEnd="12dp" />
+
+        <TextView
+            android:id="@+id/tvDisponibila"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Disponibila: Da" />
+
+    </LinearLayout>
+
+
+</LinearLayout>
+
+
+
