@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Seminar_8</string>
+    <string name="galerie_imagini">Galerie imagini</string>
+    <string name="url_invalid">Adresa paginii este invalidă sau lipsește.</string>
+</resources>
