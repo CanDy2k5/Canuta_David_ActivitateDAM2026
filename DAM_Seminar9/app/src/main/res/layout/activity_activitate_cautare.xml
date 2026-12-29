@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Introduceti numele orasului cautat" />
+
+    <EditText
+        android:id="@+id/etOras"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text" />
+
+    <Spinner
+        android:id="@+id/spZile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp" />
+
+    <Button
+        android:id="@+id/btnCallAPI"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cauta Oras" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/tvCodOras"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Codul orasului cautat" />
+    </ScrollView>
+</LinearLayout>
